@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bountyseeker"
+version = "1.0.0"
+description = "Beginner-friendly VDP / bug-bounty program finder and tracker with beginner-fit scoring and scope-check checklists"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "CyberBoy50" }]
+keywords = ["bug-bounty", "vdp", "security", "hackerone", "scope"]
+dependencies = []
+
+[project.scripts]
+bountyseeker = "bountyseeker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bountyseeker*"]

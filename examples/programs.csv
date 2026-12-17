@@ -1,0 +1,2 @@
+name,platform,program_type,scope_type,safe_harbor,response_days,min_payout_usd,url,status,policy_read,notes
+Example CSV Program,HackerOne,paid,wildcard,yes,2,50,https://hackerone.com/,watching,false,Imported from CSV example

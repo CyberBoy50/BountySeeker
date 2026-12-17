@@ -1,0 +1,9 @@
+{
+  "_comment": "EXAMPLE DATA ONLY, written from general knowledge (name/platform/type). Verify every field against the live official policy before testing anything.",
+  "programs": [
+    {"name": "Example Wide-Scope Paid Program", "platform": "HackerOne", "program_type": "paid", "scope_type": "wildcard", "safe_harbor": "yes", "response_days": 3, "min_payout_usd": 50, "url": "https://hackerone.com/", "status": "watching", "notes": "Example entry - replace with a real program you read the policy for."},
+    {"name": "Example VDP Practice Program", "platform": "self-hosted", "program_type": "vdp", "scope_type": "web", "safe_harbor": "yes", "response_days": 5, "url": "", "status": "policy-read", "policy_read": true, "notes": "Example entry."},
+    {"name": "Example Mobile Paid Program", "platform": "Bugcrowd", "program_type": "paid", "scope_type": "mobile", "safe_harbor": "unknown", "response_days": 14, "min_payout_usd": 100, "url": "https://bugcrowd.com/", "status": "watching", "notes": "Example entry."},
+    {"name": "Example API VDP", "platform": "self-hosted", "program_type": "vdp", "scope_type": "api", "safe_harbor": "no", "response_days": 30, "status": "watching", "notes": "Example entry - no safe harbor, be extra careful."}
+  ]
+}
